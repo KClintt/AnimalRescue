@@ -1,3 +1,7 @@
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.io.PrintWriter;
+
 /*
  * Name: Clinton Kessey
  * Class: CS1050
@@ -224,10 +228,6 @@ class Animal
 }
 
 //================= RESCUE CENTER CLASS =================
-
-import java.io.File;
-import java.io.FileNotFoundException;
-import java.io.PrintWriter;
 
 class RescueCenter
 {
