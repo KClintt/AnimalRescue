@@ -224,6 +224,11 @@ class Animal
 }
 
 //================= RESCUE CENTER CLASS =================
+
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.io.PrintWriter;
+
 class RescueCenter
 {
 	private String rescueName;
@@ -355,6 +360,20 @@ class RescueCenter
 				animals[i].displayAnimalAnalysis();
 			}
 		}
+	}
+
+	public void writeAnimalsToFile(String outputFileName) throws FileNotFoundException
+	{
+		File outputFile = new File(outputFileName);
+		PrintWriter fileWriter = new PrintWriter(outputFile);
+
+		fileWriter.println("Rescue Name: " + rescueName);
+		fileWriter.println("Maximum number of animals: " + animals.length);
+		fileWriter.println("Current number of animals: " + animalCount);
+
+		fileWriter.close();
+
+		System.out.println("Results written to file: " + outputFile.getAbsolutePath());
 	}
 
 }
