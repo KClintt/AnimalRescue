@@ -371,6 +371,16 @@ class RescueCenter
 		fileWriter.println("Maximum number of animals: " + animals.length);
 		fileWriter.println("Current number of animals: " + animalCount);
 
+		for (int i = 0; i < animalCount; i++)
+		{
+			fileWriter.println();
+			fileWriter.println("Name: " + animals[i].getName());
+			fileWriter.println("Species: " + animals[i].getSpecies());
+			fileWriter.printf("Weight: %.1f lbs%n", animals[i].getWeight());
+			fileWriter.println("Weight Category: " + animals[i].determineWeightCategory());
+			fileWriter.printf("Daily food amount: %.2f cups%n", animals[i].getDailyFoodAmount());
+			fileWriter.printf("Weekly food amount: %.2f cups%n", animals[i].calculateWeeklyFood());
+		}
 		fileWriter.close();
 
 		System.out.println("Results written to file: " + outputFile.getAbsolutePath());
