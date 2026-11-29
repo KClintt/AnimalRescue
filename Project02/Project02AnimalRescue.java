@@ -395,6 +395,7 @@ class RescueCenter
 		fileWriter.println();
 		fileWriter.println("Total number of animals: " + animalCount);
 		fileWriter.printf("Total weekly food required: %.2f cups%n", calculateTotalWeeklyFood());
+		double average = calculateAverageDailyFood();
 		fileWriter.printf("Average daily food amount: %.2f cups%n", calculateAverageDailyFood());
 		fileWriter.close();
 
