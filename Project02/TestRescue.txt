@@ -1,0 +1,17 @@
+Rescue Name: Test Rescue
+Maximum number of animals: 5
+Current number of animals: 2
+
+Name: Luna
+Species: Dog
+Weight: 20.0 lbs
+Weight Category: Medium
+Daily food amount: 1.50 cups
+Weekly food amount: 10.50 cups
+
+Name: Rex
+Species: Dog
+Weight: 100.0 lbs
+Weight Category: Extra Large
+Daily food amount: 3.00 cups
+Weekly food amount: 21.00 cups

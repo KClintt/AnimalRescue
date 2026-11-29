@@ -11,15 +11,19 @@ public class Project02AnimalRescue
 {
 	public static void main(String[] args)
 	{
+
 		Animal animal1 = new Animal("Luna", "Dog", 20.0, 1.50);
 
 		Animal animal2 = new Animal("Rex", "Dog", 100.0, 3.00);
+		RescueCenter rescue = new RescueCenter("Test Rescue", 5);
+		rescue.addAnimal(animal1);
+		rescue.addAnimal(animal2);
 
 		animal1.displayAnimalAnalysis();
 		animal2.displayAnimalAnalysis();
 		try
 		{
-			testRescue.writeAnimalsToFile("TestRescue.txt");
+			rescue.writeAnimalsToFile("TestRescue.txt");
 		} catch (FileNotFoundException exception)
 		{
 			System.out.println("Could not open TestRescue.txt for writing.");
