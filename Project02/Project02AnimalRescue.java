@@ -373,6 +373,12 @@ class RescueCenter
 		}
 	}
 
+	/**
+	 * Writes the rescue details and food analysis to a text file.
+	 *
+	 * @param outputFileName the name of the report file
+	 * @throws FileNotFoundException if the file cannot be opened for writing
+	 */
 	public void writeAnimalsToFile(String outputFileName) throws FileNotFoundException
 	{
 		File outputFile = new File(outputFileName);
