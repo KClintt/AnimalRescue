@@ -1,6 +1,3 @@
-import java.io.FileNotFoundException;
-import java.io.PrintWriter;
-
 /*
  * Name: Clinton Kessey
  * Class: CS1050
@@ -360,13 +357,4 @@ class RescueCenter
 		}
 	}
 
-	public void writeAnimalsToFile(String fileName) throws FileNotFoundException
-	{
-		try (PrintWriter writer = new PrintWriter(fileName))
-		{
-			writer.println("Rescue Name: " + rescueName);
-			writer.println("Maximum number of animals: " + animals.length);
-			writer.println("Current number of animals: " + animalCount);
-		}
-	}
 }
