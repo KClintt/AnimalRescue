@@ -392,6 +392,10 @@ class RescueCenter
 			fileWriter.printf("Daily food amount: %.2f cups%n", animals[i].getDailyFoodAmount());
 			fileWriter.printf("Weekly food amount: %.2f cups%n", animals[i].calculateWeeklyFood());
 		}
+		fileWriter.println();
+		fileWriter.println("Total number of animals: " + animalCount);
+		fileWriter.printf("Total weekly food required: %.2f cups%n", calculateTotalWeeklyFood());
+		fileWriter.printf("Average daily food amount: %.2f cups%n", calculateAverageDailyFood());
 		fileWriter.close();
 
 		System.out.println("Results written to file: " + outputFile.getAbsolutePath());
