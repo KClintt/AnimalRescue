@@ -17,6 +17,13 @@ public class Project02AnimalRescue
 
 		animal1.displayAnimalAnalysis();
 		animal2.displayAnimalAnalysis();
+		try
+		{
+			testRescue.writeAnimalsToFile("TestRescue.txt");
+		} catch (FileNotFoundException exception)
+		{
+			System.out.println("Could not open TestRescue.txt for writing.");
+		}
 //		displayProgramSummary();
 //
 //		// ===== TEST 1 =====
