@@ -99,9 +99,7 @@ public class Project02AnimalRescue
 	}
 }
 
-//================= ANIMAL CLASS =================
-//After independently implementing and testing the Animal class,
-//add your completed Animal class below.
+//================= ANIMAL CLASS ================
 /**
  * Represents an animal in the rescue center. Stores information about the
  * animal.

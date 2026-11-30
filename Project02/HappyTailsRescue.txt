@@ -1,0 +1,38 @@
+Rescue Name: Happy Tails Rescue
+Maximum number of animals: 5
+Current number of animals: 4
+
+Name: Pip
+Species: Bird
+Weight: 19.9 lbs
+Weight Category: Small
+Daily food amount: 1.00 cups
+Weekly food amount: 7.00 cups
+
+Name: Luna
+Species: Dog
+Weight: 20.0 lbs
+Weight Category: Medium
+Daily food amount: 2.00 cups
+Weekly food amount: 14.00 cups
+
+Name: Scout
+Species: Dog
+Weight: 50.0 lbs
+Weight Category: Large
+Daily food amount: 3.00 cups
+Weekly food amount: 21.00 cups
+
+Name: Rex
+Species: Dog
+Weight: 100.0 lbs
+Weight Category: Extra Large
+Daily food amount: 4.00 cups
+Weekly food amount: 28.00 cups
+
+Total number of animals: 4
+Total weekly food required: 70.00 cups
+Average daily food amount: 2.50 cups
+Animals at or above the average daily food amount:
+Scout: 3.00 cups
+Rex: 4.00 cups
