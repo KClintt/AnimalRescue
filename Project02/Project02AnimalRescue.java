@@ -54,6 +54,13 @@ public class Project02AnimalRescue
 	}
 
 	// ================= SETUP =================
+	/**
+	 * Reads animal records and adds them to a rescue.
+	 *
+	 * @param fileName the input file name
+	 * @param rescue   the rescue that receives the animals
+	 * @throws FileNotFoundException if the input file cannot be opened
+	 */
 	public static void rescueSetUp(String fileName, RescueCenter rescue) throws FileNotFoundException
 	{
 		File inputFile = new File(fileName);
@@ -74,6 +81,12 @@ public class Project02AnimalRescue
 	}
 
 	// ================= ANALYSIS =================
+	/**
+	 * Displays animal details and food totals, then saves the report.
+	 *
+	 * @param rescue the rescue to analyze
+	 * @throws FileNotFoundException if the report file cannot be opened
+	 */
 	public static void runAnalysis(RescueCenter rescue) throws FileNotFoundException
 	{
 		rescue.displayAnimalResults();
