@@ -8,6 +8,11 @@ import java.util.Scanner;
  * Class: CS1050
  * Description: Animal Rescue Center Analysis - Iteration 02
  */
+/**
+ * Runs both rescue tests and handles file errors.
+ *
+ * @param args command-line arguments
+ */
 public class Project02AnimalRescue
 {
 	public static void main(String[] args)
