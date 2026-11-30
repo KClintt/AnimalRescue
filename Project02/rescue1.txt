@@ -1,0 +1,4 @@
+Pip Bird 19.9 1.00
+Luna Dog 20.0 2.00
+Scout Dog 50.0 3.00
+Rex Dog 100.0 4.00
