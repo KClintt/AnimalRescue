@@ -351,7 +351,8 @@ class RescueCenter
 
 			if (dailyFood >= average)
 			{
-				animals[i].displayAnimalAnalysis();
+
+				System.out.printf("%s: %.2f cups%n", animals[i].getName(), dailyFood);
 			}
 		}
 	}
