@@ -219,7 +219,10 @@ class Animal
 }
 
 //================= RESCUE CENTER CLASS =================
-
+/**
+ * Represents a rescue center that stores animals and analyzes their food
+ * requirements.
+ */
 class RescueCenter
 {
 	private String rescueName;
