@@ -105,6 +105,9 @@ public class Project02AnimalRescue
 	}
 
 	// ================= DISPLAY =================
+	/**
+	 * Displays an overview of the program.
+	 */
 	public static void displayProgramSummary()
 	{
 		System.out.println("**************************************");
