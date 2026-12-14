@@ -120,7 +120,7 @@ public class Project02AnimalRescue
 	}
 }
 
-//================= ANIMAL CLASS ================
+// ================= ANIMAL CLASS ================
 /**
  * Represents an animal in the rescue center. Stores information about the
  * animal.
